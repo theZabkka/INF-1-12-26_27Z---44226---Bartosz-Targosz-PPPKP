@@ -1,10 +1,12 @@
 def get_type_name(value):
     # Return the type name of value.
+    return(type(value))
     pass
 
 
 def to_int(value):
     # Convert value to an integer.
+    
     pass
 
 
