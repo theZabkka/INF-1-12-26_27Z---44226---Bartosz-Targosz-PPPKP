@@ -1,28 +1,53 @@
 def sign(value):
     # Return -1, 0, or 1 based on value.
-    pass
+    if value>0:
+        value=1
+        return value
+    elif value==0:
+        value=0
+        return value
+    elif value<0:
+        value=-1
+        return value
 
 
 def absolute_value(value):
     # Return value without its sign.
-    pass
+    if value<0:
+        value=abs(value)
+        return value
 
 
 def max_of_two(a, b):
-    # Return the larger value.
-    pass
+    if a>b:
+        return a
+    elif b>a:
+        return b
+    else:
+        return a
+    
 
 
 def grade(score):
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    elif score >= 60:
+        return "D"
+    else:
+        return "F"
     # Return A for scores of 90 or more.
     # Return B for scores of 80 or more.
     # Return C for scores of 70 or more.
     # Return D for scores of 60 or more.
     # Return F for lower scores.
-    pass
 
 
 def fizz_buzz(value):
+    
     # Return FizzBuzz for multiples of 3 and 5.
     # Return Fizz for multiples of 3.
     # Return Buzz for multiples of 5.
